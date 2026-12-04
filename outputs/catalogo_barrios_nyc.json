@@ -1,0 +1,1218 @@
+{
+  "Bronx": {
+    "Allerton": {
+      "lat": 40.865775,
+      "lon": -73.85725,
+      "mediana_usd": 112.61,
+      "n": 30
+    },
+    "Baychester": {
+      "lat": 40.86919,
+      "lon": -73.83954,
+      "mediana_usd": 168.17,
+      "n": 7
+    },
+    "Belmont": {
+      "lat": 40.85312,
+      "lon": -73.886366,
+      "mediana_usd": 82.97,
+      "n": 11
+    },
+    "Bronxdale": {
+      "lat": 40.856428,
+      "lon": -73.865214,
+      "mediana_usd": 64.24,
+      "n": 10
+    },
+    "Castle Hill": {
+      "lat": 40.81675,
+      "lon": -73.8508,
+      "mediana_usd": 168.17,
+      "n": 9
+    },
+    "City Island": {
+      "lat": 40.84688,
+      "lon": -73.78796,
+      "mediana_usd": 133.16,
+      "n": 11
+    },
+    "Claremont Village": {
+      "lat": 40.84032,
+      "lon": -73.90973,
+      "mediana_usd": 120.0,
+      "n": 17
+    },
+    "Clason Point": {
+      "lat": 40.813395,
+      "lon": -73.86159,
+      "mediana_usd": 99.67,
+      "n": 15
+    },
+    "Co-op City": {
+      "lat": 40.86169,
+      "lon": -73.825647,
+      "mediana_usd": 76.1,
+      "n": 4
+    },
+    "Concourse": {
+      "lat": 40.82102,
+      "lon": -73.92712,
+      "mediana_usd": 119.0,
+      "n": 29
+    },
+    "Concourse Village": {
+      "lat": 40.831826,
+      "lon": -73.916109,
+      "mediana_usd": 110.04,
+      "n": 16
+    },
+    "East Morrisania": {
+      "lat": 40.83149,
+      "lon": -73.8873,
+      "mediana_usd": 199.67,
+      "n": 5
+    },
+    "Eastchester": {
+      "lat": 40.8813,
+      "lon": -73.83522,
+      "mediana_usd": 106.26,
+      "n": 6
+    },
+    "Edenwald": {
+      "lat": 40.891036,
+      "lon": -73.8408,
+      "mediana_usd": 83.5,
+      "n": 23
+    },
+    "Fieldston": {
+      "lat": 40.893965,
+      "lon": -73.902442,
+      "mediana_usd": 130.28,
+      "n": 6
+    },
+    "Fordham": {
+      "lat": 40.860335,
+      "lon": -73.89926,
+      "mediana_usd": 71.93,
+      "n": 28
+    },
+    "Highbridge": {
+      "lat": 40.835145,
+      "lon": -73.924815,
+      "mediana_usd": 60.98,
+      "n": 10
+    },
+    "Hunts Point": {
+      "lat": 40.81575,
+      "lon": -73.888055,
+      "mediana_usd": 52.13,
+      "n": 16
+    },
+    "Kingsbridge": {
+      "lat": 40.880017,
+      "lon": -73.90246,
+      "mediana_usd": 85.83,
+      "n": 19
+    },
+    "Longwood": {
+      "lat": 40.818009,
+      "lon": -73.90254,
+      "mediana_usd": 107.97,
+      "n": 22
+    },
+    "Melrose": {
+      "lat": 40.821055,
+      "lon": -73.915617,
+      "mediana_usd": 119.5,
+      "n": 12
+    },
+    "Morris Heights": {
+      "lat": 40.8494,
+      "lon": -73.92199,
+      "mediana_usd": 94.6,
+      "n": 9
+    },
+    "Morris Park": {
+      "lat": 40.8509,
+      "lon": -73.85859,
+      "mediana_usd": 74.67,
+      "n": 21
+    },
+    "Morrisania": {
+      "lat": 40.829143,
+      "lon": -73.900715,
+      "mediana_usd": 104.02,
+      "n": 6
+    },
+    "Mott Haven": {
+      "lat": 40.811131,
+      "lon": -73.918966,
+      "mediana_usd": 159.0,
+      "n": 37
+    },
+    "Mount Eden": {
+      "lat": 40.84224,
+      "lon": -73.91485,
+      "mediana_usd": 89.63,
+      "n": 3
+    },
+    "Mount Hope": {
+      "lat": 40.84755,
+      "lon": -73.905481,
+      "mediana_usd": 57.64,
+      "n": 28
+    },
+    "North Riverdale": {
+      "lat": 40.905016,
+      "lon": -73.900535,
+      "mediana_usd": 115.33,
+      "n": 6
+    },
+    "Norwood": {
+      "lat": 40.87647,
+      "lon": -73.87887,
+      "mediana_usd": 89.8,
+      "n": 21
+    },
+    "Olinville": {
+      "lat": 40.884538,
+      "lon": -73.86511,
+      "mediana_usd": 59.06,
+      "n": 4
+    },
+    "Parkchester": {
+      "lat": 40.838096,
+      "lon": -73.864795,
+      "mediana_usd": 115.41,
+      "n": 16
+    },
+    "Pelham Bay": {
+      "lat": 40.84581,
+      "lon": -73.836416,
+      "mediana_usd": 82.67,
+      "n": 3
+    },
+    "Pelham Gardens": {
+      "lat": 40.864315,
+      "lon": -73.844535,
+      "mediana_usd": 114.7,
+      "n": 24
+    },
+    "Port Morris": {
+      "lat": 40.809887,
+      "lon": -73.93061,
+      "mediana_usd": 162.8,
+      "n": 19
+    },
+    "Schuylerville": {
+      "lat": 40.840135,
+      "lon": -73.830811,
+      "mediana_usd": 105.72,
+      "n": 6
+    },
+    "Soundview": {
+      "lat": 40.82652,
+      "lon": -73.87576,
+      "mediana_usd": 91.77,
+      "n": 12
+    },
+    "Spuyten Duyvil": {
+      "lat": 40.880953,
+      "lon": -73.91701,
+      "mediana_usd": 203.1,
+      "n": 3
+    },
+    "Throgs Neck": {
+      "lat": 40.8215,
+      "lon": -73.819451,
+      "mediana_usd": 144.8,
+      "n": 21
+    },
+    "Tremont": {
+      "lat": 40.844564,
+      "lon": -73.89112,
+      "mediana_usd": 115.15,
+      "n": 8
+    },
+    "Unionport": {
+      "lat": 40.82805,
+      "lon": -73.849597,
+      "mediana_usd": 163.73,
+      "n": 9
+    },
+    "University Heights": {
+      "lat": 40.860327,
+      "lon": -73.908323,
+      "mediana_usd": 104.08,
+      "n": 5
+    },
+    "Van Nest": {
+      "lat": 40.845465,
+      "lon": -73.86723,
+      "mediana_usd": 146.42,
+      "n": 10
+    },
+    "Wakefield": {
+      "lat": 40.894379,
+      "lon": -73.85595,
+      "mediana_usd": 99.93,
+      "n": 41
+    },
+    "West Farms": {
+      "lat": 40.83973,
+      "lon": -73.88043,
+      "mediana_usd": 186.54,
+      "n": 3
+    },
+    "Westchester Square": {
+      "lat": 40.84435,
+      "lon": -73.847519,
+      "mediana_usd": 96.48,
+      "n": 3
+    },
+    "Williamsbridge": {
+      "lat": 40.87687,
+      "lon": -73.856745,
+      "mediana_usd": 91.4,
+      "n": 24
+    },
+    "Woodlawn": {
+      "lat": 40.899739,
+      "lon": -73.863861,
+      "mediana_usd": 121.12,
+      "n": 8
+    }
+  },
+  "Brooklyn": {
+    "Bath Beach": {
+      "lat": 40.604965,
+      "lon": -74.00808,
+      "mediana_usd": 214.75,
+      "n": 17
+    },
+    "Bay Ridge": {
+      "lat": 40.63322,
+      "lon": -74.02483,
+      "mediana_usd": 83.37,
+      "n": 67
+    },
+    "Bedford-Stuyvesant": {
+      "lat": 40.68528,
+      "lon": -73.93682,
+      "mediana_usd": 135.07,
+      "n": 1195
+    },
+    "Bensonhurst": {
+      "lat": 40.612735,
+      "lon": -73.995515,
+      "mediana_usd": 114.16,
+      "n": 30
+    },
+    "Bergen Beach": {
+      "lat": 40.62609,
+      "lon": -73.91238,
+      "mediana_usd": 142.85,
+      "n": 18
+    },
+    "Boerum Hill": {
+      "lat": 40.6865,
+      "lon": -73.9854,
+      "mediana_usd": 279.33,
+      "n": 63
+    },
+    "Borough Park": {
+      "lat": 40.64215,
+      "lon": -73.99569,
+      "mediana_usd": 77.5,
+      "n": 29
+    },
+    "Brighton Beach": {
+      "lat": 40.57975,
+      "lon": -73.96137,
+      "mediana_usd": 113.0,
+      "n": 31
+    },
+    "Brooklyn Heights": {
+      "lat": 40.69305,
+      "lon": -73.995105,
+      "mediana_usd": 282.77,
+      "n": 25
+    },
+    "Brownsville": {
+      "lat": 40.664333,
+      "lon": -73.912105,
+      "mediana_usd": 119.84,
+      "n": 66
+    },
+    "Bushwick": {
+      "lat": 40.694984,
+      "lon": -73.917106,
+      "mediana_usd": 111.57,
+      "n": 525
+    },
+    "Canarsie": {
+      "lat": 40.638695,
+      "lon": -73.901133,
+      "mediana_usd": 150.72,
+      "n": 140
+    },
+    "Carroll Gardens": {
+      "lat": 40.68102,
+      "lon": -73.997161,
+      "mediana_usd": 268.0,
+      "n": 53
+    },
+    "Clinton Hill": {
+      "lat": 40.686658,
+      "lon": -73.96435,
+      "mediana_usd": 188.55,
+      "n": 126
+    },
+    "Cobble Hill": {
+      "lat": 40.687335,
+      "lon": -73.99514,
+      "mediana_usd": 275.69,
+      "n": 16
+    },
+    "Columbia St": {
+      "lat": 40.684567,
+      "lon": -74.003019,
+      "mediana_usd": 266.74,
+      "n": 8
+    },
+    "Coney Island": {
+      "lat": 40.57767,
+      "lon": -73.984317,
+      "mediana_usd": 65.63,
+      "n": 15
+    },
+    "Crown Heights": {
+      "lat": 40.6738,
+      "lon": -73.94209,
+      "mediana_usd": 146.02,
+      "n": 491
+    },
+    "Cypress Hills": {
+      "lat": 40.68172,
+      "lon": -73.87698,
+      "mediana_usd": 90.1,
+      "n": 110
+    },
+    "DUMBO": {
+      "lat": 40.70366,
+      "lon": -73.98592,
+      "mediana_usd": 356.27,
+      "n": 15
+    },
+    "Downtown Brooklyn": {
+      "lat": 40.696354,
+      "lon": -73.984352,
+      "mediana_usd": 236.0,
+      "n": 35
+    },
+    "Dyker Heights": {
+      "lat": 40.62002,
+      "lon": -74.00777,
+      "mediana_usd": 103.97,
+      "n": 12
+    },
+    "East Flatbush": {
+      "lat": 40.650461,
+      "lon": -73.935806,
+      "mediana_usd": 112.58,
+      "n": 334
+    },
+    "East New York": {
+      "lat": 40.66861,
+      "lon": -73.8837,
+      "mediana_usd": 133.88,
+      "n": 197
+    },
+    "Flatbush": {
+      "lat": 40.643715,
+      "lon": -73.95893,
+      "mediana_usd": 139.21,
+      "n": 176
+    },
+    "Flatlands": {
+      "lat": 40.62715,
+      "lon": -73.931152,
+      "mediana_usd": 123.6,
+      "n": 80
+    },
+    "Fort Greene": {
+      "lat": 40.68978,
+      "lon": -73.973271,
+      "mediana_usd": 189.71,
+      "n": 106
+    },
+    "Fort Hamilton": {
+      "lat": 40.61881,
+      "lon": -74.032382,
+      "mediana_usd": 170.0,
+      "n": 65
+    },
+    "Gerritsen Beach": {
+      "lat": 40.59049,
+      "lon": -73.92831,
+      "mediana_usd": 176.94,
+      "n": 4
+    },
+    "Gowanus": {
+      "lat": 40.673,
+      "lon": -73.98972,
+      "mediana_usd": 227.84,
+      "n": 69
+    },
+    "Gravesend": {
+      "lat": 40.598225,
+      "lon": -73.97536,
+      "mediana_usd": 105.1,
+      "n": 37
+    },
+    "Greenpoint": {
+      "lat": 40.729101,
+      "lon": -73.95366,
+      "mediana_usd": 271.81,
+      "n": 210
+    },
+    "Kensington": {
+      "lat": 40.64142,
+      "lon": -73.973499,
+      "mediana_usd": 75.63,
+      "n": 37
+    },
+    "Manhattan Beach": {
+      "lat": 40.58039,
+      "lon": -73.95199,
+      "mediana_usd": 134.23,
+      "n": 3
+    },
+    "Midwood": {
+      "lat": 40.61917,
+      "lon": -73.957855,
+      "mediana_usd": 97.17,
+      "n": 28
+    },
+    "Mill Basin": {
+      "lat": 40.612882,
+      "lon": -73.91826,
+      "mediana_usd": 190.05,
+      "n": 8
+    },
+    "Park Slope": {
+      "lat": 40.674419,
+      "lon": -73.97872,
+      "mediana_usd": 221.42,
+      "n": 113
+    },
+    "Prospect Heights": {
+      "lat": 40.677205,
+      "lon": -73.966894,
+      "mediana_usd": 248.26,
+      "n": 58
+    },
+    "Prospect-Lefferts Gardens": {
+      "lat": 40.65925,
+      "lon": -73.953385,
+      "mediana_usd": 133.5,
+      "n": 134
+    },
+    "Red Hook": {
+      "lat": 40.677249,
+      "lon": -74.01101,
+      "mediana_usd": 207.68,
+      "n": 19
+    },
+    "Sea Gate": {
+      "lat": 40.576658,
+      "lon": -74.010356,
+      "mediana_usd": 172.25,
+      "n": 12
+    },
+    "Sheepshead Bay": {
+      "lat": 40.596206,
+      "lon": -73.954633,
+      "mediana_usd": 122.59,
+      "n": 60
+    },
+    "South Slope": {
+      "lat": 40.66445,
+      "lon": -73.985437,
+      "mediana_usd": 194.04,
+      "n": 74
+    },
+    "Sunset Park": {
+      "lat": 40.65179,
+      "lon": -74.003853,
+      "mediana_usd": 154.63,
+      "n": 158
+    },
+    "Vinegar Hill": {
+      "lat": 40.701478,
+      "lon": -73.982915,
+      "mediana_usd": 229.44,
+      "n": 12
+    },
+    "Williamsburg": {
+      "lat": 40.712356,
+      "lon": -73.95333,
+      "mediana_usd": 184.03,
+      "n": 649
+    },
+    "Windsor Terrace": {
+      "lat": 40.6556,
+      "lon": -73.97898,
+      "mediana_usd": 174.85,
+      "n": 43
+    }
+  },
+  "Manhattan": {
+    "Battery Park City": {
+      "lat": 40.709506,
+      "lon": -74.016465,
+      "mediana_usd": 269.45,
+      "n": 12
+    },
+    "Chelsea": {
+      "lat": 40.74612,
+      "lon": -73.99717,
+      "mediana_usd": 230.0,
+      "n": 387
+    },
+    "Chinatown": {
+      "lat": 40.716218,
+      "lon": -73.99478,
+      "mediana_usd": 224.0,
+      "n": 153
+    },
+    "Civic Center": {
+      "lat": 40.713174,
+      "lon": -74.003782,
+      "mediana_usd": 344.88,
+      "n": 6
+    },
+    "East Harlem": {
+      "lat": 40.794427,
+      "lon": -73.943675,
+      "mediana_usd": 135.2,
+      "n": 310
+    },
+    "East Village": {
+      "lat": 40.72695,
+      "lon": -73.984598,
+      "mediana_usd": 207.65,
+      "n": 274
+    },
+    "Financial District": {
+      "lat": 40.70775,
+      "lon": -74.00856,
+      "mediana_usd": 388.57,
+      "n": 257
+    },
+    "Flatiron District": {
+      "lat": 40.742205,
+      "lon": -73.99002,
+      "mediana_usd": 255.37,
+      "n": 38
+    },
+    "Gramercy": {
+      "lat": 40.734861,
+      "lon": -73.98501,
+      "mediana_usd": 235.18,
+      "n": 118
+    },
+    "Greenwich Village": {
+      "lat": 40.73213,
+      "lon": -73.99786,
+      "mediana_usd": 472.57,
+      "n": 85
+    },
+    "Harlem": {
+      "lat": 40.813596,
+      "lon": -73.947355,
+      "mediana_usd": 121.11,
+      "n": 860
+    },
+    "Hell's Kitchen": {
+      "lat": 40.761243,
+      "lon": -73.992388,
+      "mediana_usd": 232.83,
+      "n": 836
+    },
+    "Inwood": {
+      "lat": 40.86576,
+      "lon": -73.92336,
+      "mediana_usd": 71.93,
+      "n": 59
+    },
+    "Kips Bay": {
+      "lat": 40.74128,
+      "lon": -73.979279,
+      "mediana_usd": 224.36,
+      "n": 175
+    },
+    "Little Italy": {
+      "lat": 40.719137,
+      "lon": -73.99647,
+      "mediana_usd": 199.13,
+      "n": 72
+    },
+    "Lower East Side": {
+      "lat": 40.719472,
+      "lon": -73.990298,
+      "mediana_usd": 257.27,
+      "n": 264
+    },
+    "Marble Hill": {
+      "lat": 40.876123,
+      "lon": -73.909987,
+      "mediana_usd": 134.59,
+      "n": 6
+    },
+    "Midtown": {
+      "lat": 40.753031,
+      "lon": -73.98122,
+      "mediana_usd": 372.64,
+      "n": 1079
+    },
+    "Morningside Heights": {
+      "lat": 40.805238,
+      "lon": -73.9601,
+      "mediana_usd": 121.03,
+      "n": 51
+    },
+    "Murray Hill": {
+      "lat": 40.749014,
+      "lon": -73.976847,
+      "mediana_usd": 272.94,
+      "n": 290
+    },
+    "NoHo": {
+      "lat": 40.726325,
+      "lon": -73.992825,
+      "mediana_usd": 426.46,
+      "n": 12
+    },
+    "Nolita": {
+      "lat": 40.72175,
+      "lon": -73.99463,
+      "mediana_usd": 256.76,
+      "n": 65
+    },
+    "Roosevelt Island": {
+      "lat": 40.76175,
+      "lon": -73.95041,
+      "mediana_usd": 181.01,
+      "n": 13
+    },
+    "SoHo": {
+      "lat": 40.72387,
+      "lon": -74.001958,
+      "mediana_usd": 398.0,
+      "n": 120
+    },
+    "Stuyvesant Town": {
+      "lat": 40.734725,
+      "lon": -73.978943,
+      "mediana_usd": 186.05,
+      "n": 18
+    },
+    "Theater District": {
+      "lat": 40.75911,
+      "lon": -73.98384,
+      "mediana_usd": 399.0,
+      "n": 243
+    },
+    "Tribeca": {
+      "lat": 40.717888,
+      "lon": -74.00764,
+      "mediana_usd": 530.65,
+      "n": 55
+    },
+    "Two Bridges": {
+      "lat": 40.711075,
+      "lon": -73.994288,
+      "mediana_usd": 168.53,
+      "n": 10
+    },
+    "Upper East Side": {
+      "lat": 40.77187,
+      "lon": -73.955401,
+      "mediana_usd": 226.88,
+      "n": 658
+    },
+    "Upper West Side": {
+      "lat": 40.78626,
+      "lon": -73.974187,
+      "mediana_usd": 206.5,
+      "n": 641
+    },
+    "Washington Heights": {
+      "lat": 40.84566,
+      "lon": -73.93842,
+      "mediana_usd": 92.92,
+      "n": 217
+    },
+    "West Village": {
+      "lat": 40.734594,
+      "lon": -74.004079,
+      "mediana_usd": 315.72,
+      "n": 134
+    }
+  },
+  "Queens": {
+    "Arverne": {
+      "lat": 40.593187,
+      "lon": -73.794985,
+      "mediana_usd": 184.43,
+      "n": 58
+    },
+    "Astoria": {
+      "lat": 40.76493,
+      "lon": -73.923938,
+      "mediana_usd": 123.12,
+      "n": 246
+    },
+    "Bay Terrace": {
+      "lat": 40.78736,
+      "lon": -73.7804,
+      "mediana_usd": 34.84,
+      "n": 3
+    },
+    "Bayside": {
+      "lat": 40.763475,
+      "lon": -73.771654,
+      "mediana_usd": 163.37,
+      "n": 40
+    },
+    "Bayswater": {
+      "lat": 40.608543,
+      "lon": -73.763285,
+      "mediana_usd": 97.69,
+      "n": 10
+    },
+    "Belle Harbor": {
+      "lat": 40.57783,
+      "lon": -73.848653,
+      "mediana_usd": 243.99,
+      "n": 6
+    },
+    "Bellerose": {
+      "lat": 40.73091,
+      "lon": -73.725033,
+      "mediana_usd": 168.3,
+      "n": 10
+    },
+    "Breezy Point": {
+      "lat": 40.566845,
+      "lon": -73.871326,
+      "mediana_usd": 160.09,
+      "n": 6
+    },
+    "Briarwood": {
+      "lat": 40.70799,
+      "lon": -73.81434,
+      "mediana_usd": 95.9,
+      "n": 19
+    },
+    "Cambria Heights": {
+      "lat": 40.69543,
+      "lon": -73.733054,
+      "mediana_usd": 141.8,
+      "n": 41
+    },
+    "College Point": {
+      "lat": 40.784162,
+      "lon": -73.842509,
+      "mediana_usd": 158.4,
+      "n": 27
+    },
+    "Corona": {
+      "lat": 40.74295,
+      "lon": -73.86309,
+      "mediana_usd": 106.5,
+      "n": 27
+    },
+    "Ditmars Steinway": {
+      "lat": 40.77523,
+      "lon": -73.90865,
+      "mediana_usd": 135.87,
+      "n": 97
+    },
+    "Douglaston": {
+      "lat": 40.76741,
+      "lon": -73.74069,
+      "mediana_usd": 138.09,
+      "n": 3
+    },
+    "East Elmhurst": {
+      "lat": 40.76297,
+      "lon": -73.87839,
+      "mediana_usd": 141.0,
+      "n": 125
+    },
+    "Edgemere": {
+      "lat": 40.596137,
+      "lon": -73.76973,
+      "mediana_usd": 153.07,
+      "n": 6
+    },
+    "Elmhurst": {
+      "lat": 40.74033,
+      "lon": -73.87809,
+      "mediana_usd": 71.3,
+      "n": 132
+    },
+    "Far Rockaway": {
+      "lat": 40.597721,
+      "lon": -73.757265,
+      "mediana_usd": 94.81,
+      "n": 32
+    },
+    "Flushing": {
+      "lat": 40.75601,
+      "lon": -73.820247,
+      "mediana_usd": 99.95,
+      "n": 204
+    },
+    "Forest Hills": {
+      "lat": 40.71849,
+      "lon": -73.848353,
+      "mediana_usd": 127.36,
+      "n": 47
+    },
+    "Fresh Meadows": {
+      "lat": 40.741518,
+      "lon": -73.78696,
+      "mediana_usd": 128.4,
+      "n": 22
+    },
+    "Glendale": {
+      "lat": 40.704,
+      "lon": -73.884119,
+      "mediana_usd": 108.22,
+      "n": 44
+    },
+    "Hollis": {
+      "lat": 40.71078,
+      "lon": -73.76253,
+      "mediana_usd": 104.4,
+      "n": 13
+    },
+    "Howard Beach": {
+      "lat": 40.66186,
+      "lon": -73.845257,
+      "mediana_usd": 120.79,
+      "n": 27
+    },
+    "Jackson Heights": {
+      "lat": 40.752022,
+      "lon": -73.880898,
+      "mediana_usd": 115.23,
+      "n": 75
+    },
+    "Jamaica": {
+      "lat": 40.683432,
+      "lon": -73.78428,
+      "mediana_usd": 125.66,
+      "n": 188
+    },
+    "Jamaica Estates": {
+      "lat": 40.719205,
+      "lon": -73.79707,
+      "mediana_usd": 92.27,
+      "n": 24
+    },
+    "Jamaica Hills": {
+      "lat": 40.71169,
+      "lon": -73.79805,
+      "mediana_usd": 135.62,
+      "n": 9
+    },
+    "Kew Gardens": {
+      "lat": 40.708751,
+      "lon": -73.83076,
+      "mediana_usd": 75.92,
+      "n": 12
+    },
+    "Kew Gardens Hills": {
+      "lat": 40.722025,
+      "lon": -73.816222,
+      "mediana_usd": 68.31,
+      "n": 22
+    },
+    "Laurelton": {
+      "lat": 40.67658,
+      "lon": -73.74494,
+      "mediana_usd": 143.0,
+      "n": 33
+    },
+    "Long Island City": {
+      "lat": 40.753391,
+      "lon": -73.937143,
+      "mediana_usd": 207.55,
+      "n": 230
+    },
+    "Maspeth": {
+      "lat": 40.728994,
+      "lon": -73.903096,
+      "mediana_usd": 120.21,
+      "n": 50
+    },
+    "Middle Village": {
+      "lat": 40.71624,
+      "lon": -73.878235,
+      "mediana_usd": 163.77,
+      "n": 8
+    },
+    "Neponsit": {
+      "lat": 40.56948,
+      "lon": -73.86156,
+      "mediana_usd": 275.47,
+      "n": 3
+    },
+    "Ozone Park": {
+      "lat": 40.67796,
+      "lon": -73.85118,
+      "mediana_usd": 99.99,
+      "n": 56
+    },
+    "Queens Village": {
+      "lat": 40.71096,
+      "lon": -73.73964,
+      "mediana_usd": 143.0,
+      "n": 51
+    },
+    "Rego Park": {
+      "lat": 40.726132,
+      "lon": -73.859183,
+      "mediana_usd": 110.26,
+      "n": 31
+    },
+    "Richmond Hill": {
+      "lat": 40.69549,
+      "lon": -73.831745,
+      "mediana_usd": 101.0,
+      "n": 64
+    },
+    "Ridgewood": {
+      "lat": 40.703897,
+      "lon": -73.903419,
+      "mediana_usd": 110.2,
+      "n": 133
+    },
+    "Rockaway Beach": {
+      "lat": 40.58789,
+      "lon": -73.81418,
+      "mediana_usd": 160.4,
+      "n": 35
+    },
+    "Rosedale": {
+      "lat": 40.6587,
+      "lon": -73.734841,
+      "mediana_usd": 125.67,
+      "n": 73
+    },
+    "South Ozone Park": {
+      "lat": 40.671976,
+      "lon": -73.810145,
+      "mediana_usd": 166.37,
+      "n": 38
+    },
+    "Springfield Gardens": {
+      "lat": 40.66668,
+      "lon": -73.75942,
+      "mediana_usd": 164.18,
+      "n": 99
+    },
+    "St. Albans": {
+      "lat": 40.696374,
+      "lon": -73.761513,
+      "mediana_usd": 115.04,
+      "n": 87
+    },
+    "Sunnyside": {
+      "lat": 40.74292,
+      "lon": -73.91977,
+      "mediana_usd": 110.63,
+      "n": 115
+    },
+    "Whitestone": {
+      "lat": 40.78302,
+      "lon": -73.81452,
+      "mediana_usd": 115.93,
+      "n": 17
+    },
+    "Woodhaven": {
+      "lat": 40.693577,
+      "lon": -73.853359,
+      "mediana_usd": 88.5,
+      "n": 53
+    },
+    "Woodside": {
+      "lat": 40.74476,
+      "lon": -73.902617,
+      "mediana_usd": 71.93,
+      "n": 133
+    }
+  },
+  "Staten Island": {
+    "Arrochar": {
+      "lat": 40.59273,
+      "lon": -74.07552,
+      "mediana_usd": 215.0,
+      "n": 9
+    },
+    "Bull's Head": {
+      "lat": 40.614819,
+      "lon": -74.164112,
+      "mediana_usd": 141.49,
+      "n": 4
+    },
+    "Castleton Corners": {
+      "lat": 40.612753,
+      "lon": -74.12276,
+      "mediana_usd": 203.81,
+      "n": 3
+    },
+    "Clifton": {
+      "lat": 40.61989,
+      "lon": -74.077767,
+      "mediana_usd": 124.39,
+      "n": 9
+    },
+    "Concord": {
+      "lat": 40.60344,
+      "lon": -74.08586,
+      "mediana_usd": 76.5,
+      "n": 4
+    },
+    "Eltingville": {
+      "lat": 40.54273,
+      "lon": -74.15135,
+      "mediana_usd": 201.99,
+      "n": 3
+    },
+    "Emerson Hill": {
+      "lat": 40.606229,
+      "lon": -74.133842,
+      "mediana_usd": 108.42,
+      "n": 6
+    },
+    "Grant City": {
+      "lat": 40.579976,
+      "lon": -74.10963,
+      "mediana_usd": 119.84,
+      "n": 5
+    },
+    "Great Kills": {
+      "lat": 40.553562,
+      "lon": -74.1461,
+      "mediana_usd": 108.52,
+      "n": 5
+    },
+    "Grymes Hill": {
+      "lat": 40.61416,
+      "lon": -74.08928,
+      "mediana_usd": 332.8,
+      "n": 3
+    },
+    "Howland Hook": {
+      "lat": 40.63018,
+      "lon": -74.16863,
+      "mediana_usd": 141.96,
+      "n": 3
+    },
+    "Mariners Harbor": {
+      "lat": 40.6347,
+      "lon": -74.16003,
+      "mediana_usd": 91.29,
+      "n": 17
+    },
+    "Midland Beach": {
+      "lat": 40.57455,
+      "lon": -74.09462,
+      "mediana_usd": 117.63,
+      "n": 5
+    },
+    "New Brighton": {
+      "lat": 40.640705,
+      "lon": -74.090095,
+      "mediana_usd": 129.38,
+      "n": 12
+    },
+    "Port Richmond": {
+      "lat": 40.632685,
+      "lon": -74.135962,
+      "mediana_usd": 82.05,
+      "n": 6
+    },
+    "Prince's Bay": {
+      "lat": 40.52339,
+      "lon": -74.20739,
+      "mediana_usd": 143.33,
+      "n": 5
+    },
+    "Randall Manor": {
+      "lat": 40.636031,
+      "lon": -74.11395,
+      "mediana_usd": 99.56,
+      "n": 13
+    },
+    "Rosebank": {
+      "lat": 40.61378,
+      "lon": -74.070838,
+      "mediana_usd": 96.02,
+      "n": 6
+    },
+    "Shore Acres": {
+      "lat": 40.608935,
+      "lon": -74.067736,
+      "mediana_usd": 82.76,
+      "n": 6
+    },
+    "South Beach": {
+      "lat": 40.583016,
+      "lon": -74.084244,
+      "mediana_usd": 90.25,
+      "n": 5
+    },
+    "St. George": {
+      "lat": 40.6438,
+      "lon": -74.08443,
+      "mediana_usd": 110.63,
+      "n": 23
+    },
+    "Stapleton": {
+      "lat": 40.62817,
+      "lon": -74.07965,
+      "mediana_usd": 134.03,
+      "n": 13
+    },
+    "Tompkinsville": {
+      "lat": 40.63313,
+      "lon": -74.0857,
+      "mediana_usd": 94.27,
+      "n": 29
+    },
+    "Tottenville": {
+      "lat": 40.507114,
+      "lon": -74.24944,
+      "mediana_usd": 160.0,
+      "n": 3
+    },
+    "West Brighton": {
+      "lat": 40.63304,
+      "lon": -74.11527,
+      "mediana_usd": 86.1,
+      "n": 17
+    },
+    "Westerleigh": {
+      "lat": 40.620387,
+      "lon": -74.136059,
+      "mediana_usd": 190.49,
+      "n": 5
+    }
+  }
+}

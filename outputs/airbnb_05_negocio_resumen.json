@@ -1,0 +1,119 @@
+{
+  "tipologia": [
+    {
+      "room_type": "Hotel Room",
+      "count": 457,
+      "median": 432.0,
+      "mean": 528.11
+    },
+    {
+      "room_type": "Entire Home/Apt",
+      "count": 11429,
+      "median": 221.27,
+      "mean": 297.03
+    },
+    {
+      "room_type": "Private Room",
+      "count": 9270,
+      "median": 102.6,
+      "mean": 171.98
+    },
+    {
+      "room_type": "Shared Room",
+      "count": 191,
+      "median": 53.98,
+      "mean": 149.71
+    }
+  ],
+  "distritos": [
+    {
+      "neighbourhood_group_cleansed": "Manhattan",
+      "listados": 9398,
+      "participacion_pct": 44.02,
+      "mediana": 237.83,
+      "media": 323.74,
+      "p25": 143.64,
+      "p75": 402.2
+    },
+    {
+      "neighbourhood_group_cleansed": "Brooklyn",
+      "listados": 7220,
+      "participacion_pct": 33.82,
+      "mediana": 151.22,
+      "media": 203.46,
+      "p25": 84.63,
+      "p75": 249.64
+    },
+    {
+      "neighbourhood_group_cleansed": "Queens",
+      "listados": 3609,
+      "participacion_pct": 16.91,
+      "mediana": 120.0,
+      "media": 164.5,
+      "p25": 71.74,
+      "p75": 194.0
+    },
+    {
+      "neighbourhood_group_cleansed": "Staten Island",
+      "listados": 296,
+      "participacion_pct": 1.39,
+      "mediana": 107.3,
+      "media": 143.13,
+      "p25": 77.06,
+      "p75": 161.78
+    },
+    {
+      "neighbourhood_group_cleansed": "Bronx",
+      "listados": 824,
+      "participacion_pct": 3.86,
+      "mediana": 106.18,
+      "media": 135.17,
+      "p25": 67.48,
+      "p75": 162.85
+    }
+  ],
+  "distancia_ts": [
+    {
+      "rango_km": "< 2 km",
+      "count": 3684,
+      "median": 297.07,
+      "mean": 384.33
+    },
+    {
+      "rango_km": "2 - 5 km",
+      "count": 4079,
+      "median": 234.76,
+      "mean": 319.11
+    },
+    {
+      "rango_km": "5 - 10 km",
+      "count": 7153,
+      "median": 143.33,
+      "mean": 206.24
+    },
+    {
+      "rango_km": "> 10 km",
+      "count": 6431,
+      "median": 122.0,
+      "mean": 165.78
+    }
+  ],
+  "superhost": [
+    {
+      "perfil": "Anfitrión Estándar",
+      "listados": 14835,
+      "precio_mediano": 174.41,
+      "reseñas_medianas": 3.0,
+      "reseñas_mes": 0.57,
+      "ocupacion_est_365": 0.0
+    },
+    {
+      "perfil": "Superhost",
+      "listados": 6512,
+      "precio_mediano": 171.43,
+      "reseñas_medianas": 22.0,
+      "reseñas_mes": 1.25,
+      "ocupacion_est_365": 120.0
+    }
+  ]
+}

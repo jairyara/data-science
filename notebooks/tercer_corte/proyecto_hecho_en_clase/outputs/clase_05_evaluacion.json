@@ -1,0 +1,25 @@
+{
+  "decision": {
+    "regresor_evaluado": "Árbol",
+    "clasificador_evaluado": "Arbol",
+    "umbral_alta": 222.0,
+    "metodo": "Evaluación única en bloque cronológico test",
+    "ajuste_con_test": false,
+    "nota": "No seleccionar hiperparámetros con test"
+  },
+  "regresion_test": {
+    "MAE": 84.43856888026811,
+    "MSE": 14333.441991203395,
+    "RMSE": 119.7223537657166,
+    "R2": 0.7051766636213372
+  },
+  "clasificacion_test": {
+    "accuracy": 0.788704128440367,
+    "precision": 0.964172813487882,
+    "recall": 0.565512978986403,
+    "f1": 0.7128944292948968
+  },
+  "roc_auc": 0.9577353370834794,
+  "filas_test": 3488,
+  "prevalencia_alta_test": 0.4638761467889908
+}

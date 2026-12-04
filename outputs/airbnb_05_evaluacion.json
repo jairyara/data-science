@@ -1,0 +1,26 @@
+{
+  "decision": {
+    "regresor_evaluado": "XGBoost (log)",
+    "clasificador_evaluado": "XGBoost",
+    "umbral_alta": 297.93,
+    "metodo": "Evaluación única sobre partición estratificada test (20%)",
+    "ajuste_con_test": false,
+    "nota": "No se ajustaron hiperparámetros ni umbrales con el conjunto test"
+  },
+  "regresion_test": {
+    "MAE": 60.3408,
+    "MedAE": 26.9102,
+    "RMSE": 125.7575,
+    "R2": 0.7135,
+    "R2_log": 0.8312
+  },
+  "clasificacion_test": {
+    "accuracy": 0.9021,
+    "precision": 0.8425,
+    "recall": 0.7477,
+    "f1": 0.7922,
+    "roc_auc": 0.9509
+  },
+  "filas_test": 4270,
+  "prevalencia_alta_test": 0.2496
+}

@@ -1,0 +1,19 @@
+{
+  "objetivo": "cnt",
+  "predictores": [
+    "mnth",
+    "weekday",
+    "weathersit",
+    "holiday",
+    "workingday",
+    "temp",
+    "hum",
+    "windspeed",
+    "hr_sin",
+    "hr_cos"
+  ],
+  "modelo": "Árbol",
+  "mae_validacion": 88.80950347791777,
+  "fecha_inicio": "2011-01-01",
+  "fecha_fin": "2012-08-06"
+}

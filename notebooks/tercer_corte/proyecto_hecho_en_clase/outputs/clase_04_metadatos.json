@@ -1,0 +1,21 @@
+{
+  "objetivo_original": "cnt",
+  "etiqueta": "demanda_alta",
+  "regla": "1 si cnt > umbral; 0 en otro caso",
+  "umbral_alta": 222.0,
+  "predictores": [
+    "mnth",
+    "weekday",
+    "weathersit",
+    "holiday",
+    "workingday",
+    "temp",
+    "hum",
+    "windspeed",
+    "hr_sin",
+    "hr_cos"
+  ],
+  "modelo": "Arbol",
+  "metrica_seleccion": "f1_alta en validacion",
+  "archivo_test_reservado": "clase_02_test.csv"
+}

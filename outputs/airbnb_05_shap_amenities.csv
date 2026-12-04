@@ -1,0 +1,27 @@
+comodidad,impacto_medio_tarifa_%,prima_marginal_shap_%
+Washer,3.38,6.87
+Gym,1.6,6.81
+Tv,1.7,6.27
+Patio Or Balcony,0.96,3.72
+Pool,0.22,3.39
+Hot Tub,0.14,3.01
+Air Conditioning,1.01,2.73
+Free Parking,0.54,2.58
+Hair Dryer,1.11,2.5
+First Aid Kit,0.83,1.66
+Dedicated Workspace,0.68,1.37
+Self Check-In,0.62,1.19
+Coffee Maker,0.56,1.13
+Wifi,0.03,0.86
+Elevator,0.32,0.79
+Paid Parking,0.24,0.7
+Fire Extinguisher,0.41,0.64
+Dryer,0.22,0.54
+Refrigerator,0.19,0.41
+Kitchen,0.15,0.32
+Iron,0.14,-0.09
+Carbon Monoxide Alarm,0.14,-0.13
+Bathtub,0.23,-0.37
+Dishes And Silverware,0.27,-0.47
+Smoke Alarm,0.08,-0.72
+Microwave,0.5,-1.03

@@ -1,0 +1,18 @@
+REFLEXIÓN TÉCNICA · INSIDE AIRBNB NYC · ENTREGA FINAL (TERCER CORTE)
+Autores: Jair Yara & Catherinne Gutiérrez
+
+1. PROBLEMA Y PRODUCTO
+Se construyó un sistema predictivo de Dynamic Pricing e Inteligencia de Mercado para alojamientos turísticos en New York City (21,347 registros limpios de Inside Airbnb). El sistema integra un regresor (XGBoost (log)) que estima la tarifa óptima por noche ($USD) y un clasificador (XGBoost) que predice la probabilidad de pertenecer al segmento Tarifa Alta / Premium (price_usd > $297.93, P75 del bloque fit). Ambos modelos se consumen desde la aplicación web local app.py (Streamlit) sin reentrenar.
+
+2. RESULTADOS VERIFICADOS SOBRE TEST RESERVADO (4,270 propiedades no vistas)
+- Regresión: MAE = $60.34 | MedAE = $26.91 | RMSE = $125.76 | R² = 0.7135 | R² (log) = 0.8312.
+- Clasificación: Accuracy = 90.21% | Precision = 84.25% | Recall = 74.77% | F1 = 79.22% | ROC-AUC = 0.9509.
+
+3. ALCANCES Y LÍMITES METODOLÓGICOS
+- Corte transversal: los datos reflejan un snapshot de junio de 2026; no capturan estacionalidad mensual (verano vs invierno) ni eventos puntuales de NYC.
+- Atributos no observados: calidad fotográfica, diseño interior, piso o vista panorámica explican parte de los errores residuales en el segmento de ultra-lujo.
+- Independencia de modelos: el regresor y el clasificador se entrenaron de forma independiente; cerca del umbral ($298 USD) sus salidas pueden complementarse pero no implican causalidad.
+- Contexto regulatorio: la Local Law 18 restringe estancias menores a 30 noches en NYC, por lo que cualquier recomendación tarifaria en el simulador debe validarse frente al cumplimiento legal del anfitrión.
+
+4. HOJA DE RUTA A PRODUCCIÓN
+Para llevar este prototipo académico a un entorno comercial real se requeriría: ingesta mensual automatizada de snapshots y calendarios de demanda futura, incorporación de variables de eventos/estacionalidad, monitoreo continuo de drift de precios, validación A/B sobre tasa de conversión y despliegue seguro con control de versiones de modelos.

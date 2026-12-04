@@ -1,0 +1,25 @@
+REFLEXIÓN TÉCNICA · BIKE SHARING · CLASE 06
+
+Problema y producto
+Se estudió la demanda horaria de bicicletas mediante calendario y clima. La regresión estima alquileres y la clasificación detecta demanda alta: cnt > 222.00. El prototipo local muestra evaluación histórica y permite explorar escenarios de 2011–2012.
+
+Resultados observados
+Regresor seleccionado: Árbol. MAE = 84.44, RMSE = 119.72, R² = 0.705 sobre 3488 observaciones de prueba.
+Clasificador: Arbol. Precision = 0.964, recall = 0.566, F1 = 0.713. Un recall de 56.55% implica que una parte importante de las horas altas no fue detectada. La precisión de las alarmas no equivale a detectar toda la demanda alta.
+
+Tres escenarios reproducidos con los pipelines
+- Hora laboral: 2012-07-16, 08:00; estimación 469.77; clase Alta; probabilidad de alta 97.6%.
+- Fin de semana: 2012-07-15, 12:00; estimación 290.46; clase Alta; probabilidad de alta 97.2%.
+- Clima adverso: 2012-07-16, 08:00; estimación 77.28; clase Baja; probabilidad de alta 12.5%.
+
+De modelamiento a despliegue
+Las clases 3–4 ajustaron y seleccionaron modelos con validación temporal. La clase 5 evaluó los pipelines finales en el test reservado. La clase 6 utiliza predict/predict_proba sin entrenar: una interfaz permite consultar escenarios y leer métricas. Un archivo joblib por sí solo no ofrece formulario, validación de entrada ni comunicación de resultados.
+
+Límites
+El clima se introduce manualmente; no hay un servicio meteorológico. Los datos pertenecen a 2011–2012 y no validan decisiones actuales ni otras ciudades. El EDA inicial de las guías cubre el conjunto completo; la selección posterior respeta las particiones. Los dos modelos son independientes y sus respuestas pueden discrepar. La salida de regresión se redondea y se acota a cero solo en pantalla; las métricas conservan predicciones originales. Los cambios entre escenarios no demuestran causalidad.
+
+Para producción
+Harían falta pronósticos meteorológicos disponibles en el momento real de predicción, datos recientes, validación prospectiva, costos de faltantes y redistribución, seguimiento de errores y cambios de distribución, y un proceso de actualización. El recall observado requiere revisión respecto de un objetivo operativo definido. Se entrega un prototipo académico local; no se publica en Internet.
+
+Evidencias
+app.py; clase_06_panel.png; clase_06_simulador.png; clase_06_escenarios.csv; dependencias_entorno.txt.

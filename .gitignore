@@ -64,5 +64,15 @@ data/evaluation/**/raw/*
 *.7z
 .tmp*
 
+# Conservar artefactos CSV livianos necesarios para app.py (Streamlit)
+!outputs/airbnb_03_comparacion.csv
+!outputs/airbnb_04_comparacion.csv
+!outputs/airbnb_05_metricas_regresion.csv
+!outputs/airbnb_05_metricas_clasificacion.csv
+!outputs/airbnb_05_predicciones_test.csv
+!outputs/airbnb_05_shap_importancia.csv
+!outputs/airbnb_05_shap_amenities.csv
+!outputs/airbnb_06_escenarios.csv
+
 # Reports & generated figures (optional to keep or track selectively)
 reports/figures/

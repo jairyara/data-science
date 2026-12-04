@@ -1,0 +1,71 @@
+variable,mean_abs_shap_log,mean_shap_signed,impacto_medio_tarifa_%
+minimum_nights,0.21025294,3.3330383e-05,23.4
+accommodates,0.16823143,-0.008378263,18.32
+min_dist_to_landmark_km,0.13115063,0.0050574266,14.01
+room_type_Entire Home/Apt,0.08716986,0.0020718842,9.11
+dist_times_square_km,0.08646281,0.0019785976,9.03
+availability_365,0.08141996,0.0003273925,8.48
+bedrooms_num,0.052921474,-0.0034146707,5.43
+is_short_term,0.04867112,1.2264745e-05,4.99
+calculated_host_listings_count,0.04468727,-0.00085950963,4.57
+dist_financial_district_km,0.044263266,-0.004786298,4.53
+bathrooms_num,0.043178596,-0.0010737787,4.41
+review_scores_rating_clean,0.039270964,0.001972493,4.01
+bathrooms_per_accommodates,0.035525665,0.0042549763,3.62
+has_washer,0.03323189,0.0010648493,3.38
+reviews_per_month_clean,0.030793063,0.0049036974,3.13
+dist_brooklyn_bridge_km,0.027572474,0.0016192946,2.8
+property_type_grouped_Private room in rental unit,0.026720995,-0.0051790737,2.71
+beds_num,0.02575003,-0.0016373603,2.61
+total_amenities_count,0.025003381,0.002188504,2.53
+longitude,0.02491715,-0.0042628217,2.52
+room_type_Private Room,0.024394305,-0.0028852662,2.47
+has_tv,0.016862385,0.0006676534,1.7
+has_gym,0.01583227,-0.0023071263,1.6
+dist_central_park_km,0.01555663,0.0025993292,1.57
+latitude,0.013818325,-0.0015795081,1.39
+availability_ratio_365,0.012155651,-0.00045567777,1.22
+number_of_reviews,0.01204744,-0.000948225,1.21
+has_hair_dryer,0.011032255,0.00017322594,1.11
+has_air_conditioning,0.010098643,-0.00031869274,1.01
+has_patio_or_balcony,0.009546693,-0.00043618013,0.96
+has_first_aid_kit,0.008246524,-6.0398605e-05,0.83
+accommodates_per_bedroom,0.0074839173,0.00021181404,0.75
+has_dedicated_workspace,0.006814863,-0.00016975951,0.68
+beds_per_bedroom,0.0066560195,0.0007408224,0.67
+has_self_check-in,0.0061820457,-0.00072318106,0.62
+has_coffee_maker,0.005552514,-0.0004785546,0.56
+has_free_parking,0.00535877,-0.00042255913,0.54
+has_microwave,0.004939451,0.00047263835,0.5
+property_type_grouped_Other,0.004531993,-0.00034187196,0.45
+host_is_superhost,0.0044103926,0.00057939143,0.44
+neighbourhood_group_cleansed_Brooklyn,0.0041913013,-0.00017358105,0.42
+neighbourhood_group_cleansed_Bronx,0.004156163,-0.00062725745,0.42
+has_fire_extinguisher,0.0040480746,-0.0002862342,0.41
+room_type_Shared Room,0.0036713802,0.00022637127,0.37
+property_type_grouped_Entire rental unit,0.003569688,0.0016278742,0.36
+has_elevator,0.0032389278,-0.00030032897,0.32
+neighbourhood_group_cleansed_Manhattan,0.0031413902,-0.00031777268,0.31
+property_type_grouped_Entire condo,0.002760659,-0.00017582966,0.28
+has_dishes_and_silverware,0.0027360197,-0.000111694695,0.27
+property_type_grouped_Private room in townhouse,0.0024350476,0.0005736546,0.24
+has_paid_parking,0.0023978888,0.00016162201,0.24
+has_bathtub,0.0022626284,5.227837e-05,0.23
+has_pool,0.0021683509,-0.00013478215,0.22
+has_dryer,0.002150595,3.536239e-05,0.22
+has_refrigerator,0.0019328698,-0.00016692586,0.19
+neighbourhood_group_cleansed_Queens,0.0018509474,-0.00050857814,0.19
+has_kitchen,0.0015192901,0.00018308079,0.15
+has_carbon_monoxide_alarm,0.00143433,-8.802643e-05,0.14
+has_iron,0.0013728747,0.0004097882,0.14
+property_type_grouped_Private room in home,0.0013629786,0.00020593544,0.14
+has_hot_tub,0.0013565838,-0.00019858495,0.14
+host_identity_verified,0.0012279354,0.00038654485,0.12
+property_type_grouped_Room in hotel,0.0012272722,0.0009830892,0.12
+has_smoke_alarm,0.0008229896,-2.550886e-05,0.08
+room_type_Hotel Room,0.00070875476,0.00057005824,0.07
+property_type_grouped_Entire home,0.000644148,-1.8331159e-05,0.06
+property_type_grouped_Entire townhouse,0.0006312532,-1.8464176e-05,0.06
+neighbourhood_group_cleansed_Staten Island,0.0005498365,-7.2258495e-06,0.05
+has_wifi,0.0002983276,5.5232877e-06,0.03
+has_reviews,0.00013022752,-1.8113107e-05,0.01
