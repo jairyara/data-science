@@ -62,10 +62,10 @@
   ],
   "modelo": "XGBoost",
   "metrica_seleccion": "f1_val (Tarifa Alta)",
-  "accuracy_validacion": 0.9034,
-  "precision_validacion": 0.8403,
-  "recall_validacion": 0.7576,
-  "f1_validacion": 0.7968,
-  "roc_auc_validacion": 0.9534,
+  "accuracy_validacion": 0.906,
+  "precision_validacion": 0.843,
+  "recall_validacion": 0.767,
+  "f1_validacion": 0.8032,
+  "roc_auc_validacion": 0.9532,
   "archivo_test_reservado": "airbnb_02_test.csv"
 }

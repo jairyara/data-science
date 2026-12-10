@@ -2,13 +2,14 @@ REFLEXIÓN TÉCNICA · INSIDE AIRBNB NYC · ENTREGA FINAL (TERCER CORTE)
 Autores: Jair Yara & Catherinne Gutiérrez
 
 1. PROBLEMA Y PRODUCTO
-Se construyó un sistema predictivo de Dynamic Pricing e Inteligencia de Mercado para alojamientos turísticos en New York City (21,347 registros limpios de Inside Airbnb). El sistema integra un regresor (XGBoost (log)) que estima la tarifa óptima por noche ($USD) y un clasificador (XGBoost) que predice la probabilidad de pertenecer al segmento Tarifa Alta / Premium (price_usd > $297.93, P75 del bloque fit). Ambos modelos se consumen desde la aplicación web local app.py (Streamlit) sin reentrenar.
+Se construyó un sistema predictivo de Dynamic Pricing e Inteligencia de Mercado para alojamientos turísticos en New York City (21,347 registros limpios de Inside Airbnb). El sistema integra un regresor (XGBoost afinado CV (log)) que estima la tarifa óptima por noche ($USD) y un clasificador (XGBoost) que predice la probabilidad de pertenecer al segmento Tarifa Alta / Premium (price_usd > $297.93, P75 del bloque fit). Ambos modelos se consumen desde la aplicación web local app.py (Streamlit) sin reentrenar.
 
 2. RESULTADOS VERIFICADOS SOBRE TEST RESERVADO (4,270 propiedades no vistas)
-- Regresión: MAE = $60.34 | MedAE = $26.91 | RMSE = $125.76 | R² = 0.7135 | R² (log) = 0.8312.
-- Clasificación: Accuracy = 90.21% | Precision = 84.25% | Recall = 74.77% | F1 = 79.22% | ROC-AUC = 0.9509.
+- Regresión: MAE = $58.52 | MedAE = $25.82 | RMSE = $124.29 | R² = 0.7201 | R² (log) = 0.8397.
+- Clasificación: Accuracy = 90.44% | Precision = 84.78% | Recall = 75.23% | F1 = 79.72% | ROC-AUC = 0.9512.
 
 3. ALCANCES Y LÍMITES METODOLÓGICOS
+- Criterios del Project Charter: se cumplen R² ≥ 0.65, R² log ≥ 0.70, MedAE < $30 y la superación del baseline; la meta de MAE < $45 no se alcanza de forma global. El afinamiento con validación cruzada (Notebook 03) mostró que el techo lo fija la información disponible: en propiedades ≤ $500/noche (~90% del mercado) el MAE sí queda por debajo de $45, mientras que el segmento de lujo concentra buena parte del error.
 - Corte transversal: los datos reflejan un snapshot de junio de 2026; no capturan estacionalidad mensual (verano vs invierno) ni eventos puntuales de NYC.
 - Atributos no observados: calidad fotográfica, diseño interior, piso o vista panorámica explican parte de los errores residuales en el segmento de ultra-lujo.
 - Independencia de modelos: el regresor y el clasificador se entrenaron de forma independiente; cerca del umbral ($298 USD) sus salidas pueden complementarse pero no implican causalidad.

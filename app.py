@@ -111,6 +111,7 @@ if not obligatorias.issubset(pred_test.columns):
     st.stop()
 
 umbral_alta = float(meta_cla["umbral_alta"])
+medae_test = float(metricas_reg.loc[metricas_reg["modelo"] == "Final", "MedAE"].iloc[0])
 amenity_cols = [c for c in predictores if c.startswith("has_") and c != "has_reviews"]
 
 
@@ -151,6 +152,19 @@ with tab_eval:
     c3.metric("RMSE ($USD)", f"${fila_reg['RMSE']:.2f}")
     c4.metric("R² (escala USD)", f"{fila_reg['R2']:.3f}")
     c5.metric("R² (escala log)", f"{fila_reg['R2_log']:.3f}")
+
+    if "criterios_charter" in negocio:
+        with st.expander("🎯 Verificación frente a los criterios de éxito del Project Charter", expanded=True):
+            cc1, cc2 = st.columns([1.1, 1.0])
+            with cc1:
+                st.dataframe(pd.DataFrame(negocio["criterios_charter"]), width="stretch", hide_index=True)
+            with cc2:
+                st.dataframe(pd.DataFrame(negocio["error_por_segmento"]), width="stretch", hide_index=True)
+            st.caption(
+                f"La meta de MAE < $45 no se alcanza de forma global porque el segmento de lujo (> $500/noche) "
+                f"concentra gran parte del error. En propiedades ≤ $500/noche (~90% del mercado) el MAE es "
+                f"**${negocio['mae_hasta_500']:.2f}**, por debajo de la meta."
+            )
 
     st.divider()
     st.subheader(f"Desempeño del Clasificador sobre Test (Tarifa Alta > ${umbral_alta:.2f} USD/noche)")
@@ -213,7 +227,7 @@ with tab_eval:
         )
         st.bar_chart(err_boro)
 
-    with st.expander("📋 Ver tablas comparativas de los 6 algoritmos evaluados en validación"):
+    with st.expander(f"📋 Ver tablas comparativas de los {len(comp_reg)} modelos de regresión y {len(comp_cla)} de clasificación evaluados en validación"):
         t1, t2 = st.columns(2)
         with t1:
             st.markdown("**Regresión (Validación interna)**")
@@ -290,7 +304,8 @@ with tab_sim:
         with col_b:
             st.markdown("#### 📅 Regulación y Reputación")
             minimum_nights = st.number_input(
-                "Estancia mínima (noches)", min_value=1, max_value=365, value=3, step=1
+                "Estancia mínima (noches)", min_value=1, max_value=365, value=30, step=1,
+                help="En NYC la Local Law 18 restringe estancias menores a 30 noches; el valor típico del mercado es 30.",
             )
             availability_365 = st.slider("Disponibilidad anual (días/año)", 0, 365, 200)
             superhost = st.checkbox("¿Anfitrión es Superhost?", value=True)
@@ -403,7 +418,7 @@ with tab_sim:
 
         st.caption(
             f"Segmento Tarifa Alta definido como precio > ${umbral_alta:.2f} USD/noche (P75 del bloque fit). "
-            f"Rango competitivo sugerido (±MedAE): **${max(10, estimacion - 28):,.0f} – ${estimacion + 28:,.0f} USD/noche**."
+            f"Rango competitivo sugerido (±MedAE): **${max(10, estimacion - medae_test):,.0f} – ${estimacion + medae_test:,.0f} USD/noche**."
         )
 
         with st.expander("🔍 Ver vector completo de 55 predictores enviados a los modelos"):
@@ -437,17 +452,20 @@ with tab_neg:
         st.markdown(
             "La **tipología (`room_type`)** y la **capacidad (`accommodates`)** son las palancas internas "
             "dominantes tanto en el análisis exploratorio como en SHAP. El regresor final estima la tarifa "
-            "base con un error absoluto mediano inferior a **$28 USD/noche**."
+            f"base con un error absoluto mediano de **${medae_test:.2f} USD/noche** sobre propiedades no vistas."
         )
         st.dataframe(pd.DataFrame(negocio["tipologia"]), width="stretch", hide_index=True)
 
     with st.expander("2️⃣ ¿Qué comodidades (amenities) generan el mayor incremento marginal real?"):
+        top_am = shap_am.sort_values("prima_marginal_shap_%", ascending=False).head(7)
+        lista_am = ", ".join(
+            f"{nombre} (+{prima:.2f}%)" for nombre, prima in zip(top_am["comodidad"], top_am["prima_marginal_shap_%"])
+        )
         st.markdown(
             "Al controlar por distrito, tamaño y tipología mediante **SHAP** (*ceteris paribus*), "
-            "las comodidades que aportan mayor prima marginal neta son **lavadora (+6.87%), gimnasio (+6.81%), "
-            "TV (+6.27%), balcón/patio (+3.72%), piscina (+3.39%), jacuzzi (+3.01%), aire acondicionado (+2.73%) "
-            "y espacio de trabajo dedicado (+1.37%)**. En contraste, el **Wifi (+0.86%)** es prácticamente "
-            "universal (>98% de los listados): indispensable como estándar básico, pero sin poder diferenciador."
+            f"las comodidades con mayor prima marginal neta son: **{lista_am}**. "
+            "El **Wifi** está en más del 98% de los listados: indispensable como estándar básico, "
+            "pero sin poder diferenciador. Ver la tabla de recomendaciones de inversión más abajo."
         )
 
     with st.expander("3️⃣ ¿Cómo influye la proximidad geográfica a hitos turísticos de Manhattan?"):
@@ -470,6 +488,24 @@ with tab_neg:
             "Ser **Superhost** no implica cobrar tarifas más altas (`$171.43` vs `$174.41` mediana), sino "
             "sostener mayor **volumen de reseñas, frecuencia mensual de reservas y ocupación**. En contraste, "
             "la regulación **Local Law 18** (`minimum_nights < 30`) sí genera una brecha tarifaria sustancial "
-            "confirmada en el Top de importancia SHAP."
+            "confirmada en el Top de importancia SHAP. El **tiempo de respuesta del anfitrión** no pudo "
+            "evaluarse: la columna `host_response_time` viene 100% vacía en este corte de Inside Airbnb."
         )
         st.dataframe(pd.DataFrame(negocio["superhost"]), width="stretch", hide_index=True)
+
+    if "recomendaciones_distrito" in negocio:
+        st.divider()
+        st.subheader("💼 Recomendaciones Accionables para Anfitriones")
+        pos = pd.DataFrame(negocio["posicion_precio"]).set_index("posicion")["% propiedades"]
+        r1, r2, r3 = st.columns(3)
+        r1.metric("Subvaloradas (> 25% bajo el mercado)", f"{pos.get('Subvalorada', 0):.1f}%")
+        r2.metric("Alineadas (±25%)", f"{pos.get('Alineada', 0):.1f}%")
+        r3.metric("Sobrevaloradas (> 25% sobre el mercado)", f"{pos.get('Sobrevalorada', 0):.1f}%")
+        st.caption(
+            "Posición de la tarifa publicada frente al precio estimado por el modelo en el conjunto de prueba. "
+            "La brecha también refleja atributos no observados (estado, fotos): es una alerta para revisión, no un veredicto."
+        )
+        st.markdown("**Por distrito:** banda de referencia P25–P75 y proporción de oferta mal posicionada.")
+        st.dataframe(pd.DataFrame(negocio["recomendaciones_distrito"]), width="stretch", hide_index=True)
+        st.markdown("**Por comodidades:** prima marginal SHAP frente a su prevalencia en el mercado.")
+        st.dataframe(pd.DataFrame(negocio["recomendaciones_comodidades"]), width="stretch", hide_index=True)

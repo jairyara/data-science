@@ -1,134 +1,159 @@
-# 🗽 Modelo Predictivo y de Inteligencia de Mercado (Inside Airbnb NYC)
-## Proyecto de Ciencia de Datos - X Semestre
-**Metodología:** CRISP-DM | **Autores:** Jair Yara & Catherinne Gutiérrez  
-**Repositorio Oficial:** [https://github.com/jairyara/data-science](https://github.com/jairyara/data-science)  
-**Documento Fundacional:** [Project Charter V0.1](plantilla_project_charter_v0_1.md) | [Hoja de Ruta Metodológica](RECOMENDACIONES_ROADMAP.md)
+# 🗽 Inside Airbnb NYC · Dynamic Pricing e Inteligencia de Mercado
+## Proyecto Final · Electiva Técnica III (Ciencia de Datos) · X Semestre
+
+**Integrantes:** Jair Yara · Catherinne Gutiérrez
+**Metodología:** CRISP-DM · **Documento fundacional:** [Project Charter V0.1](plantilla_project_charter_v0_1.md) · [Hoja de ruta](RECOMENDACIONES_ROADMAP.md)
+
+Sistema que estima la **tarifa óptima por noche** de un alojamiento en Nueva York (regresión), predice si pertenece al **segmento de tarifa alta** (clasificación) y explica con **SHAP** qué variables mueven el precio. Incluye seis notebooks ejecutables, los modelos entrenados y una aplicación **Streamlit** con métricas, simulador y respuestas de negocio.
 
 ---
 
-## 🎯 Entrega Oficial - Segundo Corte: Fases 2 y 3 (CRISP-DM)
-Este repositorio consolida el desarrollo formal de las fases de **Comprensión de Datos (*Data Understanding*)** y **Preparación de Datos (*Data Preparation*)**, integrando las técnicas de auditoría y calidad vistas en las sesiones de clase con el pipeline de ingeniería de características para el caso de estudio de **Inside Airbnb (New York City)**.
+## 1. Preparar el equipo
 
-```mermaid
-flowchart LR
-    A["Raw Data\n30,259 filas x 90 cols"] --> B["Fase 2: Auditoría\nNulos, duplicados y tipos"]
-    B --> C["Fase 3: Limpieza & Pipeline\nImputación semántica y reglas"]
-    C --> D["Feature Engineering\n26 amenities + Haversine"]
-    D --> E["Dataset Limpio\n21,347 filas x 136 cols\n(Excel, CSV, Parquet)"]
-    E --> F["Tercer Corte:\nModelos ML & SHAP"]
+Se utilizó **Python 3.13**. Abrir una terminal en la carpeta que contiene `app.py` y `requirements.txt`.
+
+En Windows (CMD o PowerShell):
+
+```text
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
----
+En macOS o Linux:
 
-## 🧭 Mapa de Navegación de Entregables (Segundo Corte)
+```sh
+python3.13 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
 
-### 1. 📑 Informes Técnicos Ejecutivos (`reports/segundo_corte/`)
-Informes analíticos en formato Markdown con el desglose metodológico completo y justificación teórica:
+**Dataset crudo (solo para ejecutar los notebooks):** por su tamaño (15 MB), `listings.csv.gz` no se incluye en el repositorio; se adjunta por separado en la entrega. Copiarlo en:
 
-| Informe | Descripción y Contenido Clave |
-| :--- | :--- |
-| **[01. Auditoría de Calidad y Perfilado](reports/segundo_corte/01_reporte_auditoria_calidad.md)** | Diagnóstico estructural de las 30,259 filas y 90 columnas; identificación de 12 columnas 100% vacías, descarte de 8,744 filas sin variable objetivo (`price`), análisis de nulos por tipología y auditoría de tipos corruptos. |
-| **[02. Estrategia de Limpieza y Transformación](reports/segundo_corte/02_estrategia_limpieza_y_transformacion.md)** | Reglas aplicadas de exclusión justificada ($10-$2,000 USD/noche, estancias ≤ 365 días), imputación semántica ($\lceil\text{accommodates}/2\rceil$), binarización de 26 comodidades clave y cálculo de distancias Haversine a hitos de NYC. |
-| **[03. Análisis EDA y Respuestas de Negocio](reports/segundo_corte/03_analisis_eda_y_hallazgos_negocio.md)** | Respuestas cuantitativas a las 5 preguntas analíticas del *Project Charter* con estadísticas bivariadas, correlaciones y primas de valor por tipología, comodidades y localización. |
-| **[README de Entrega](reports/segundo_corte/README.md)** | Resumen ejecutivo, estructura de carpetas y guía de continuidad para el Tercer Corte. |
+```text
+data/selected/airbnb/raw/nyc/listings.csv.gz
+```
 
-### 2. 📓 Cuadernos Ejecutables Oficiales (`notebooks/segundo_corte/`)
-Notebooks de Jupyter con celdas ejecutadas, salidas renderizadas y trazabilidad completa:
+Debe usarse ese archivo (corte de junio de 2026, 30,259 filas × 90 columnas): Inside Airbnb publica un corte nuevo cada pocos meses y descargar el más reciente daría otros datos y otros resultados. La aplicación Streamlit **no** lo necesita.
 
-* **[`01_auditoria_calidad_airbnb.ipynb`](notebooks/segundo_corte/01_auditoria_calidad_airbnb.ipynb):** Aplicación de técnicas de clase sobre el dataset crudo (filas vacías, incompletas por umbral, duplicados e inspección de distribuciones).
-* **[`02_limpieza_transformacion_pipeline.ipynb`](notebooks/segundo_corte/02_limpieza_transformacion_pipeline.ipynb):** Construcción modular paso a paso del pipeline de transformación y exportación en múltiples formatos.
-* **[`03_eda_bivariado_y_preguntas_negocio.ipynb`](notebooks/segundo_corte/03_eda_bivariado_y_preguntas_negocio.ipynb):** Análisis exploratorio bivariado, distribuciones de tarifas, matrices de correlación y visualización de preguntas de negocio.
+`requirements.txt` fija las versiones exactas con las que se entrenaron los modelos (`outputs/*.joblib`); no es necesario instalar nada más. El entorno virtual `.venv/` **no** se incluye en la entrega: cada equipo lo crea con los comandos anteriores.
 
-### 3. 📊 Dataset Limpio y Procesado (`data/selected/airbnb/processed/segundo_corte/`)
-El dataset depurado y enriquecido está disponible en tres formatos para facilitar su revisión y posterior consumo:
+## 2. Ver la aplicación
 
-* **[`airbnb_nyc_limpio.xlsx`](data/selected/airbnb/processed/segundo_corte/airbnb_nyc_limpio.xlsx)** (25 MB): Formato nativo en **Microsoft Excel** con filtros automáticos, ideal para inspección visual directa en **Microsoft Teams** o suites ofimáticas.
-* **[`airbnb_nyc_limpio.csv`](data/selected/airbnb/processed/segundo_corte/airbnb_nyc_limpio.csv)** (64 MB): Formato tabular plano estándar.
-* **[`airbnb_nyc_limpio.parquet`](data/selected/airbnb/processed/segundo_corte/airbnb_nyc_limpio.parquet)** (15 MB): Formato binario columnar optimizado para carga rápida en modelos de Machine Learning (Tercer Corte).
+En Windows:
 
-### 4. 📝 Talleres y Bitácoras Prácticas de Clase (`notebooks/bitacoras_clase/`)
-Evidencia de la aplicación práctica de los talleres guiados en las sesiones de clase:
-* **`exploracion.ipynb` y `transformacion.ipynb`**: Análisis exploratorio y transformaciones sobre los ejercicios de aula.
-* **Hojas de cálculo de validación**: `sin_vacios.xlsx`, `sin_imcompletos.xlsx`, `sin_duplicados.xlsx`, `relleno.xlsx`.
-* **Copia de seguridad original**: [`BASE_DATOS_VIVEROS_MAYO_2026_ORIGINAL.xlsx`](data/backup/BASE_DATOS_VIVEROS_MAYO_2026_ORIGINAL.xlsx) preservada en `data/backup/`.
+```text
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
 
----
+En macOS o Linux:
 
-## ⚖️ Balance de Calidad: Antes vs. Después de la Preparación
+```sh
+.venv/bin/python -m streamlit run app.py
+```
 
-| Dimensión / Criterio | Estado Crudo (*Raw*) | Estado Procesado (*Segundo Corte*) | Impacto Metodológico |
-| :--- | :---: | :---: | :--- |
-| **Volumetría (Filas)** | 30,259 | **21,347** | Depuración de listados sin precio objetivo y valores aberrantes. |
-| **Dimensiones (Columnas)** | 90 | **136** | Descarte de 12 cols vacías + incorporación de 58 variables derivadas. |
-| **Variable Objetivo (`price`)** | 8,744 nulos (28.9%) + strings (`"$150.00"`) | **0 nulos** (`price_usd` en `float64`) | Estandarizada y acotada al rango realista [$10, $2000 USD/noche]. |
-| **Infraestructura (`bedrooms`/`beds`)** | ~33% valores ausentes | **0 nulos** | Imputación semántica por capacidad física: $\lceil\text{accommodates}/2\rceil$. |
-| **Baños (`bathrooms_text`)** | Strings heterogéneos (`"1.5 baths"`, `"Half-bath"`) | **0 nulos** (`bathrooms_num` en `float64`) | Conversión numérica continua estandarizada. |
-| **Comodidades (`amenities`)** | Strings anidados en JSON crudo | **26 columnas binarias** (`has_wifi`, `has_ac`, etc.) | *One-hot encoding* de facilidades de alto valor explicativo. |
-| **Geolocalización** | Coordenadas puras (`latitude`, `longitude`) | **4 distancias geodésicas** | Distancia Haversine (km) a Times Square, Central Park, Financial Dist y Brooklyn Bridge. |
-| **Condición de Anfitrión** | Cadenas de texto `'t'` / `'f'` | **Variables binarias** (1 / 0) | `host_is_superhost`, `host_identity_verified`, etc. |
+Abrir la dirección que muestra la consola (normalmente `http://localhost:8501`). Mantener la terminal abierta y detener con **Ctrl+C**. No ejecutar con `python app.py`: la aplicación necesita Streamlit.
 
----
+No hace falta reentrenar para abrir la aplicación: usa los modelos y resultados ya guardados en `outputs/`. Tiene tres pestañas:
 
-## 💡 Hallazgos Clave del Negocio (Resumen Ejecutivo)
+| Pestaña | Contenido |
+|---|---|
+| 📊 Resultados de Evaluación (Test) | Métricas de regresión y clasificación sobre el conjunto de prueba, verificación frente a los criterios del Charter, matriz de confusión, error por distrito y comparación de modelos. |
+| 🔮 Simulador de Precios y Segmento | Se elige distrito, barrio, tipología, capacidad, estancia mínima, reputación y comodidades; devuelve la tarifa estimada, el segmento y la probabilidad de tarifa alta. |
+| 💡 Preguntas de Negocio & SHAP | Importancia SHAP, respuestas a las 5 preguntas de negocio y recomendaciones para anfitriones. |
 
-1. **Tipología de Alojamiento como Factor Determinante:**
-   * La tarifa mediana de un apartamento completo (*Entire home/apt*) se sitúa en **\$225 USD/noche**, frente a **\$95 USD/noche** en habitación privada (*Private room*) y **\$60 USD/noche** en habitación compartida.
-2. **Retorno de Inversión en Comodidades (*Amenities ROI*):**
-   * **Servicios de Teletrabajo y Confort Diario:** El aire acondicionado (+33.3%, \$180 vs \$135 USD) y el espacio de trabajo dedicado (*Dedicated workspace*, +22.6%, \$190 vs \$155 USD) ofrecen el mayor beneficio marginal relativo para un anfitrión con una baja inversión de capital.
-   * **Atributos de Lujo:** Piscina (+62.8%), Jacuzzi (+45.3%) y Gimnasio (+41.2%) dominan los sobreprecios del segmento exclusivo.
-3. **Gradiente Geográfico y Densidad Turística:**
-   * Manhattan ostenta la tarifa mediana más alta (**\$200 USD/noche**), seguida de Brooklyn (**\$135 USD/noche**), Queens (**\$100 USD/noche**), Staten Island (**\$100 USD/noche**) y The Bronx (**\$90 USD/noche**).
-   * La distancia geodésica a Times Square muestra una correlación negativa moderada ($r = -0.32$), duplicando las tarifas para propiedades ubicadas a menos de 3 km del núcleo turístico.
-4. **Efecto de la Condición de *Superhost*:**
-   * Los listados gestionados por Superhosts alcanzan una prima de precio mediana del **+10.5%** (\$158 vs \$143 USD) y presentan una dispersión de calificaciones significativamente menor.
+## 3. Ejecutar los notebooks
+
+```text
+.\.venv\Scripts\python.exe -m jupyter lab          (Windows)
+.venv/bin/python -m jupyter lab                    (macOS / Linux)
+```
+
+Abrir los notebooks de `notebooks/tercer_corte/` **en orden, del 01 al 06**. En cada uno: reiniciar el kernel y ejecutar todas las celdas. También pueden abrirse en VS Code seleccionando el intérprete de `.venv`. Las rutas se resuelven solas desde la raíz del proyecto o desde la carpeta del notebook.
+
+| Notebook | Contenido | Tiempo aprox. |
+|---|---|---|
+| [`01_preparacion_y_eda_airbnb.ipynb`](notebooks/tercer_corte/01_preparacion_y_eda_airbnb.ipynb) | Preparación y análisis exploratorio: carga del dataset crudo, auditoría de calidad, limpieza, ingeniería de variables y EDA. | 10 s |
+| [`02_analisis_estadistico_variables_y_split.ipynb`](notebooks/tercer_corte/02_analisis_estadistico_variables_y_split.ipynb) | Análisis estadístico, selección de variables y división estratificada train/test (80/20). | 5 s |
+| [`03_modelamiento_regresion_precios.ipynb`](notebooks/tercer_corte/03_modelamiento_regresion_precios.ipynb) | Modelamiento de regresión: 6 algoritmos + XGBoost afinado con validación cruzada K-Fold, análisis de error por segmento. | **3 min** |
+| [`04_modelamiento_clasificacion_tarifa_alta.ipynb`](notebooks/tercer_corte/04_modelamiento_clasificacion_tarifa_alta.ipynb) | Clasificación de tarifa alta (> P75) con 6 algoritmos y análisis del umbral. | 10 s |
+| [`05_evaluacion_final_y_negocio.ipynb`](notebooks/tercer_corte/05_evaluacion_final_y_negocio.ipynb) | Evaluación final sobre prueba, criterios del Charter, SHAP global y local, subvaloración/sobreprecio, respuestas de negocio y recomendaciones. | 15 s |
+| [`06_despliegue_streamlit_y_reflexion.ipynb`](notebooks/tercer_corte/06_despliegue_streamlit_y_reflexion.ipynb) | Documentación de la app Streamlit, escenarios de prueba y reflexión. | 5 s |
+
+La ejecución regenera las salidas en `outputs/`. El conjunto de prueba se abre por primera y única vez en el notebook 05: ningún hiperparámetro ni umbral se ajustó con él.
 
 ---
 
-## 🗂️ Arquitectura del Repositorio
+## 4. Resultados sobre el conjunto de prueba (4,270 propiedades no vistas)
+
+### Regresión: tarifa por noche (XGBoost afinado con validación cruzada)
+
+| Criterio del Project Charter | Meta | Resultado | ¿Cumple? |
+|---|---|---|---|
+| Superar al baseline (mediana) | MAE < $144.78 | **$58.52** (−60%) | ✅ |
+| R² en escala USD | ≥ 0.65 | **0.720** | ✅ |
+| R² en escala logarítmica | ≥ 0.70 | **0.840** | ✅ |
+| Error absoluto mediano (MedAE) | < $30 | **$25.82** | ✅ |
+| Error absoluto medio (MAE) | < $45 | $58.52 | ❌ |
+
+**Sobre la meta de MAE:** en las propiedades de hasta $500/noche (~90% del mercado) el MAE es **$39.32**, por debajo de la meta. El ~10% de lujo (> $500/noche) concentra cerca del 40% del error total, porque su precio depende de atributos que el dataset no registra (diseño, vista, piso, fotografías). El afinamiento con validación cruzada (notebook 03) mejoró el modelo, pero confirmó que este techo lo fija la información disponible y no la configuración del algoritmo.
+
+### Clasificación: segmento de tarifa alta (> $297.93/noche, XGBoost)
+
+| Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---|---|---|---|
+| 90.4% | 84.8% | 75.2% | 79.7% | 0.951 |
+
+---
+
+## 5. Respuestas a las preguntas de negocio (Project Charter)
+
+El sustento completo (tablas, gráficos y SHAP) está en el **notebook 05** y en la pestaña 💡 de la app.
+
+1. **Precio base según tipología, capacidad y habitaciones.** La tipología es la palanca principal: mediana de $221 para apartamento completo, $103 para habitación privada y $54 para habitación compartida. Dentro de cada tipología, la capacidad escala la tarifa. El modelo estima el precio base con un error mediano de $26 por noche.
+2. **Comodidades con mayor incremento marginal.** Controlando ubicación, tamaño y tipología (SHAP), las de mayor prima son lavadora (+6.7%), TV (+5.8%), gimnasio (+5.2%), piscina, patio/balcón y jacuzzi (+3–4%) y aire acondicionado (+3.1%). Gimnasio, patio/balcón, parqueadero gratuito y auto check-in son **diferenciadoras** (menos de la mitad de la oferta las tiene). El Wifi (98% de presencia) es un requisito básico que no mueve el precio.
+3. **Proximidad a hitos turísticos frente a atributos internos.** La micro-localización (coordenadas y distancias a Times Square y Financial District) está en el top 5 de SHAP junto con tipología y capacidad. A menos de 2 km de Times Square la tarifa mediana es más del doble que a más de 10 km. La ubicación fija el nivel de precio; la capacidad y las comodidades mueven la tarifa dentro de ese nivel.
+4. **Diferencias entre distritos.** Manhattan (44% de la oferta, mediana $238) y Brooklyn (34%, mediana $151) concentran el 78% del mercado y la mayor dispersión. Queens ($120), Staten Island ($107) y Bronx ($106) son más homogéneos; Manhattan cuesta 2.24 veces más que el Bronx.
+5. **Reputación y operación del anfitrión.** Ser Superhost no sube la tarifa mediana ($171 frente a $174), pero sí se asocia a mucho más volumen de reseñas y reservas: la reputación se traduce en ocupación, no en precio. La estancia mínima (Local Law 18, menos de 30 noches) sí es una de las palancas más fuertes del precio. El tiempo de respuesta no pudo evaluarse: `host_response_time` viene 100% vacía en este corte de datos.
+
+**Recomendaciones para anfitriones:**
+- Usar el rango P25–P75 de su distrito como banda de precio: Manhattan $144–$402, Brooklyn $85–$250, Queens $72–$194, Bronx $67–$163 y Staten Island $77–$162.
+- Revisar si su tarifa está subvalorada: ~14% de la oferta cobra más de 25% por debajo del precio estimado de mercado, con una brecha mediana de ~$66 por noche.
+- Verificar el sobreprecio: otro ~17% cobra más de 25% por encima del mercado, lo que arriesga la ocupación.
+- Invertir primero en comodidades diferenciadoras antes que en las ya generalizadas.
+
+---
+
+## 6. Estructura de la entrega
 
 ```
 data-science/
-├── plantilla_project_charter_v0_1.md       # Project Charter formal del proyecto
-├── RECOMENDACIONES_ROADMAP.md              # Hoja de ruta metodológica y plan de 6 fases
-├── README.md                               # Este archivo (Landing principal)
-├── requirements.txt                        # Dependencias de Python del proyecto
-├── data/
-│   ├── backup/                             # Respaldo del dataset original de clase (Viveros)
-│   │   └── BASE_DATOS_VIVEROS_MAYO_2026_ORIGINAL.xlsx
-│   ├── evaluation/                         # Datasets evaluados como respaldo (Olist, LendingClub)
-│   └── selected/airbnb/                    # Dataset seleccionado de desarrollo
-│       ├── raw/nyc/                        # Datos crudos de Inside Airbnb NYC (listings.csv.gz)
-│       └── processed/segundo_corte/        # DATASETS LIMPIOS Y EXPORTADOS
-│           ├── airbnb_nyc_limpio.xlsx      # Dataset limpio en Excel (25 MB)
-│           ├── airbnb_nyc_limpio.csv       # Dataset limpio en CSV (64 MB)
-│           └── airbnb_nyc_limpio.parquet   # Dataset limpio en Parquet para ML (15 MB)
-├── notebooks/
-│   ├── bitacoras_clase/                    # Bitácoras y talleres prácticos de clase
-│   └── segundo_corte/                      # NOTEBOOKS EJECUTABLES OFICIALES
-│       ├── 01_auditoria_calidad_airbnb.ipynb       # Fase 2: Auditoría, nulos y técnicas de clase
-│       ├── 02_limpieza_transformacion_pipeline.ipynb # Fase 3: Pipeline de limpieza y exportación
-│       └── 03_eda_bivariado_y_preguntas_negocio.ipynb# Fase 3: EDA bivariado y 5 preguntas de negocio
-├── reports/
-│   └── segundo_corte/                      # INFORMES TÉCNICOS EN MARKDOWN
-│       ├── README.md                       # Índice y guía de la entrega
-│       ├── 01_reporte_auditoria_calidad.md         # Diagnóstico de integridad y nulos
-│       ├── 02_estrategia_limpieza_y_transformacion.md # Justificación de reglas y feature engineering
-│       └── 03_analisis_eda_y_hallazgos_negocio.md  # Respuestas con datos a preguntas de negocio
-└── src/                                    # Código modular reutilizable en Python
-    ├── __init__.py
-    ├── data_loader.py                      # Descarga y carga eficiente de datasets
-    ├── cleaning.py                         # Funciones modulares de auditoría, nulos y limpieza
-    ├── features.py                         # Extracción de comodidades y distancias Haversine
-    └── models.py                           # Arquitectura para entrenamiento y métricas (Tercer Corte)
+├── app.py                         # Aplicación Streamlit
+├── requirements.txt               # Dependencias con versiones fijadas
+├── README.md                      # Este instructivo
+├── plantilla_project_charter_v0_1.md
+├── data/selected/airbnb/raw/nyc/  # Aquí va listings.csv.gz (adjunto aparte; ver sección 1)
+├── notebooks/tercer_corte/        # Los 6 notebooks de la entrega final
+├── outputs/                       # Modelos, metadatos, métricas, predicciones, SHAP, escenarios y reflexión
+│   └── dependencias_entorno.txt   # Registro completo del entorno (evidencia; para instalar usar requirements.txt)
+└── src/                           # Funciones de limpieza (cleaning.py) e ingeniería de variables (features.py)
 ```
+
+**Material de cortes anteriores y de clase** (no necesario para ejecutar la entrega final):
+- Segundo corte (comprensión y preparación de datos): [`notebooks/segundo_corte/`](notebooks/segundo_corte/), [`reports/segundo_corte/`](reports/segundo_corte/) y el [informe ejecutivo](reports/segundo_corte/INFORME_EJECUTIVO_SEGUNDO_CORTE.md).
+- Notebooks exploratorios iniciales: `notebooks/01_…04_*.ipynb`.
+- Talleres de clase: [`notebooks/bitacoras_clase/`](notebooks/bitacoras_clase/) y el proyecto de referencia Bike Sharing en [`notebooks/tercer_corte/proyecto_hecho_en_clase/`](notebooks/tercer_corte/proyecto_hecho_en_clase/).
 
 ---
 
-## 🚀 Hoja de Ruta: Hacia el Tercer Corte (Machine Learning)
+## 7. Alcance y trabajo futuro
 
-El pipeline de preparación entrega el archivo `airbnb_nyc_limpio.parquet` completamente estandarizado, habilitando de forma directa el inicio del **Tercer Corte**:
+Prototipo académico sobre un **corte transversal** de Inside Airbnb NYC (junio de 2026). No incorpora estacionalidad ni atributos visuales, y las relaciones que muestra SHAP son asociaciones aprendidas, no causalidad. En el segmento de lujo (> $500/noche) la estimación es solo orientativa.
 
-1. **Partición Estratificada Train/Validation/Test** para evitar fuga de información (*data leakage*).
-2. **Entrenamiento de Modelos Predictivos:** Regresión Lineal Ridge/Lasso, Random Forest Regressor, **LightGBM** y **XGBoost**.
-3. **Ajuste de Hiperparámetros:** Optimización Bayesiana orientada a minimizar el *MAE* y *MedAE*.
-4. **Explicabilidad Global y Local (XAI):** Cálculo de valores **SHAP** (*SHapley Additive exPlanations*) para auditar el impacto directo de cada variable sobre las tarifas.
+La [hoja de ruta](RECOMENDACIONES_ROADMAP.md) planteó líneas que quedaron **fuera del alcance** de esta entrega y se proponen como trabajo futuro:
+- Usar `calendar.csv.gz` (precio y disponibilidad por fecha) para modelar estacionalidad y ocupación.
+- Analizar el texto de `reviews.csv.gz` y de las descripciones (sentimiento, palabras clave).
+- Agrupar micro-zonas turísticas con el GeoJSON de barrios.
+- Probar CatBoost, optimización bayesiana (Optuna) y gráficos de dependencia parcial.
+
+Las preguntas de la sección 4 de la hoja de ruta (ocupación, perfil del Superhost, efecto en reseñas) eran orientativas; las que responde esta entrega son las 5 del Project Charter.
+
+**Fuente de datos:** Inside Airbnb, *New York City listings* · [insideairbnb.com/get-the-data](https://insideairbnb.com/get-the-data/) · Licencia CC BY 4.0.

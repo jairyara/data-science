@@ -1,6 +1,6 @@
 escenario,distrito,barrio,tipologia,huespedes,min_noches,mediana_barrio_usd,tarifa_estimada_usd,segmento_predicho,prob_tarifa_alta
-1. Habitación económica (Bronx),Bronx,Allerton,Private Room,2,30,112.61,54.42,Estándar,0.0024
-2. Estudio estándar (Queens - Astoria),Queens,Astoria,Entire Home/Apt,2,30,123.12,148.47,Estándar,0.0249
-3. Apto familiar (Brooklyn - Williamsburg),Brooklyn,Williamsburg,Entire Home/Apt,4,3,184.03,491.67,Tarifa Alta,0.9057
-4. Loft Premium (Manhattan - Midtown),Manhattan,Midtown,Entire Home/Apt,4,3,372.64,1036.58,Tarifa Alta,0.9899
-5. Hotel Boutique (Manhattan - Midtown),Manhattan,Midtown,Hotel Room,2,1,372.64,331.66,Tarifa Alta,0.6359
+1. Habitación económica (Bronx),Bronx,Allerton,Private Room,2,30,112.61,61.55,Estándar,0.0024
+2. Estudio estándar (Queens - Astoria),Queens,Astoria,Entire Home/Apt,2,30,123.12,164.28,Estándar,0.0218
+3. Apto familiar (Brooklyn - Williamsburg),Brooklyn,Williamsburg,Entire Home/Apt,4,3,184.03,523.76,Tarifa Alta,0.9116
+4. Loft Premium (Manhattan - Midtown),Manhattan,Midtown,Entire Home/Apt,4,3,372.64,982.21,Tarifa Alta,0.9876
+5. Hotel Boutique (Manhattan - Midtown),Manhattan,Midtown,Hotel Room,2,1,372.64,303.51,Tarifa Alta,0.5708

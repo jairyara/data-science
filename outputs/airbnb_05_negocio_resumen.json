@@ -115,5 +115,321 @@
       "reseñas_mes": 1.25,
       "ocupacion_est_365": 120.0
     }
+  ],
+  "criterios_charter": [
+    {
+      "criterio": "Superar al baseline de mediana",
+      "meta": "MAE < $144.78",
+      "resultado": "$58.52",
+      "cumple": "✅ Sí"
+    },
+    {
+      "criterio": "R² en escala USD",
+      "meta": "≥ 0.65",
+      "resultado": "0.720",
+      "cumple": "✅ Sí"
+    },
+    {
+      "criterio": "R² en escala logarítmica",
+      "meta": "≥ 0.70",
+      "resultado": "0.840",
+      "cumple": "✅ Sí"
+    },
+    {
+      "criterio": "Error absoluto mediano (MedAE)",
+      "meta": "< $30",
+      "resultado": "$25.82",
+      "cumple": "✅ Sí"
+    },
+    {
+      "criterio": "Error absoluto medio (MAE)",
+      "meta": "< $45",
+      "resultado": "$58.52",
+      "cumple": "❌ No"
+    }
+  ],
+  "error_por_segmento": [
+    {
+      "segmento": "≤$100",
+      "propiedades": 1132,
+      "MAE": 16.14,
+      "%_propiedades": 26.51,
+      "%_error_total": 7.31
+    },
+    {
+      "segmento": "$100–200",
+      "propiedades": 1327,
+      "MAE": 31.81,
+      "%_propiedades": 31.08,
+      "%_error_total": 16.89
+    },
+    {
+      "segmento": "$200–300",
+      "propiedades": 757,
+      "MAE": 45.92,
+      "%_propiedades": 17.73,
+      "%_error_total": 13.91
+    },
+    {
+      "segmento": "$300–500",
+      "propiedades": 624,
+      "MAE": 89.31,
+      "%_propiedades": 14.61,
+      "%_error_total": 22.3
+    },
+    {
+      "segmento": "$500–1000",
+      "propiedades": 345,
+      "MAE": 161.76,
+      "%_propiedades": 8.08,
+      "%_error_total": 22.33
+    },
+    {
+      "segmento": "$1000–2000",
+      "propiedades": 85,
+      "MAE": 507.16,
+      "%_propiedades": 1.99,
+      "%_error_total": 17.25
+    }
+  ],
+  "mae_hasta_500": 39.32,
+  "posicion_precio": [
+    {
+      "posicion": "Alineada",
+      "% propiedades": 68.9
+    },
+    {
+      "posicion": "Sobrevalorada",
+      "% propiedades": 16.8
+    },
+    {
+      "posicion": "Subvalorada",
+      "% propiedades": 14.3
+    }
+  ],
+  "recomendaciones_distrito": [
+    {
+      "distrito": "Manhattan",
+      "rango_referencia_P25_P75": "$144 – $402",
+      "mediana_apto_completo": 259.03,
+      "mediana_habitacion_privada": 152.1,
+      "%_subvaloradas": 12.6,
+      "%_sobrevaloradas": 15.1,
+      "recomendacion": "Mercado equilibrado: fijar precio dentro del rango P25–P75 según tipología"
+    },
+    {
+      "distrito": "Brooklyn",
+      "rango_referencia_P25_P75": "$85 – $250",
+      "mediana_apto_completo": 197.51,
+      "mediana_habitacion_privada": 92.4,
+      "%_subvaloradas": 15.2,
+      "%_sobrevaloradas": 20.0,
+      "recomendacion": "Mercado equilibrado: fijar precio dentro del rango P25–P75 según tipología"
+    },
+    {
+      "distrito": "Queens",
+      "rango_referencia_P25_P75": "$72 – $194",
+      "mediana_apto_completo": 160.8,
+      "mediana_habitacion_privada": 83.73,
+      "%_subvaloradas": 16.2,
+      "%_sobrevaloradas": 15.1,
+      "recomendacion": "Mercado equilibrado: fijar precio dentro del rango P25–P75 según tipología"
+    },
+    {
+      "distrito": "Staten Island",
+      "rango_referencia_P25_P75": "$77 – $162",
+      "mediana_apto_completo": 117.14,
+      "mediana_habitacion_privada": 94.76,
+      "%_subvaloradas": 11.9,
+      "%_sobrevaloradas": 16.9,
+      "recomendacion": "Cuidar ocupación: predominan tarifas por encima del mercado"
+    },
+    {
+      "distrito": "Bronx",
+      "rango_referencia_P25_P75": "$67 – $163",
+      "mediana_apto_completo": 137.5,
+      "mediana_habitacion_privada": 77.88,
+      "%_subvaloradas": 17.6,
+      "%_sobrevaloradas": 16.4,
+      "recomendacion": "Mercado equilibrado: fijar precio dentro del rango P25–P75 según tipología"
+    }
+  ],
+  "recomendaciones_comodidades": [
+    {
+      "comodidad": "Washer",
+      "prima_marginal_shap_%": 6.650000095367432,
+      "prevalencia_%": 51.91,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Tv",
+      "prima_marginal_shap_%": 5.840000152587891,
+      "prevalencia_%": 83.68,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Gym",
+      "prima_marginal_shap_%": 5.239999771118164,
+      "prevalencia_%": 13.36,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Pool",
+      "prima_marginal_shap_%": 3.6600000858306885,
+      "prevalencia_%": 3.66,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Patio Or Balcony",
+      "prima_marginal_shap_%": 3.5399999618530273,
+      "prevalencia_%": 14.77,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Hot Tub",
+      "prima_marginal_shap_%": 3.2300000190734863,
+      "prevalencia_%": 2.77,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Air Conditioning",
+      "prima_marginal_shap_%": 3.0999999046325684,
+      "prevalencia_%": 75.62,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Free Parking",
+      "prima_marginal_shap_%": 2.5199999809265137,
+      "prevalencia_%": 12.05,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Hair Dryer",
+      "prima_marginal_shap_%": 2.0199999809265137,
+      "prevalencia_%": 67.42,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Wifi",
+      "prima_marginal_shap_%": 1.9700000286102295,
+      "prevalencia_%": 98.48,
+      "recomendacion": "Requisito básico: mantener, no diferencia la tarifa"
+    },
+    {
+      "comodidad": "First Aid Kit",
+      "prima_marginal_shap_%": 1.840000033378601,
+      "prevalencia_%": 45.51,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Self Check-In",
+      "prima_marginal_shap_%": 1.4800000190734863,
+      "prevalencia_%": 48.84,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Coffee Maker",
+      "prima_marginal_shap_%": 1.3899999856948853,
+      "prevalencia_%": 59.54,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Dedicated Workspace",
+      "prima_marginal_shap_%": 1.3600000143051147,
+      "prevalencia_%": 60.3,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Elevator",
+      "prima_marginal_shap_%": 1.2899999618530273,
+      "prevalencia_%": 21.13,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Paid Parking",
+      "prima_marginal_shap_%": 0.75,
+      "prevalencia_%": 21.08,
+      "recomendacion": "Inversión diferenciadora: prima con baja competencia"
+    },
+    {
+      "comodidad": "Dryer",
+      "prima_marginal_shap_%": 0.6200000047683716,
+      "prevalencia_%": 76.83,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Fire Extinguisher",
+      "prima_marginal_shap_%": 0.5299999713897705,
+      "prevalencia_%": 52.88,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Refrigerator",
+      "prima_marginal_shap_%": 0.46000000834465027,
+      "prevalencia_%": 67.99,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Iron",
+      "prima_marginal_shap_%": 0.3100000023841858,
+      "prevalencia_%": 67.22,
+      "recomendacion": "Aporta prima: recomendable si no se tiene"
+    },
+    {
+      "comodidad": "Kitchen",
+      "prima_marginal_shap_%": -0.029999999329447746,
+      "prevalencia_%": 86.49,
+      "recomendacion": "No aporta prima: no priorizar por precio"
+    },
+    {
+      "comodidad": "Carbon Monoxide Alarm",
+      "prima_marginal_shap_%": -0.2800000011920929,
+      "prevalencia_%": 86.26,
+      "recomendacion": "No aporta prima: no priorizar por precio"
+    },
+    {
+      "comodidad": "Bathtub",
+      "prima_marginal_shap_%": -0.30000001192092896,
+      "prevalencia_%": 36.68,
+      "recomendacion": "No aporta prima: no priorizar por precio"
+    },
+    {
+      "comodidad": "Smoke Alarm",
+      "prima_marginal_shap_%": -0.699999988079071,
+      "prevalencia_%": 94.6,
+      "recomendacion": "No aporta prima: no priorizar por precio"
+    },
+    {
+      "comodidad": "Microwave",
+      "prima_marginal_shap_%": -0.8500000238418579,
+      "prevalencia_%": 60.69,
+      "recomendacion": "No aporta prima: no priorizar por precio"
+    },
+    {
+      "comodidad": "Dishes And Silverware",
+      "prima_marginal_shap_%": -1.0800000429153442,
+      "prevalencia_%": 64.19,
+      "recomendacion": "No aporta prima: no priorizar por precio"
+    }
+  ],
+  "casos_shap_local": [
+    {
+      "perfil": "Apartamento completo · Manhattan",
+      "id": 1436288449664200287,
+      "real": 261.47,
+      "prediccion": 281.73
+    },
+    {
+      "perfil": "Habitación privada · Brooklyn",
+      "id": 755808864708679787,
+      "real": 94.87,
+      "prediccion": 108.0
+    },
+    {
+      "perfil": "Apartamento completo · Bronx",
+      "id": 666928089924200608,
+      "real": 137.57,
+      "prediccion": 189.77
+    }
   ]
 }
