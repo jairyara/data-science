@@ -129,7 +129,8 @@ data-science/
 ├── app.py                         # Aplicación Streamlit
 ├── requirements.txt               # Dependencias con versiones fijadas
 ├── README.md                      # Este instructivo
-├── plantilla_project_charter_v0_1.md
+├── plantilla_project_charter_v0_1.md   # Project Charter V0.1 (preguntas de negocio y criterios de éxito)
+├── RECOMENDACIONES_ROADMAP.md          # Hoja de ruta metodológica inicial
 ├── data/selected/airbnb/raw/nyc/  # Aquí va listings.csv.gz (adjunto aparte; ver sección 1)
 ├── notebooks/tercer_corte/        # Los 6 notebooks de la entrega final
 ├── outputs/                       # Modelos, metadatos, métricas, predicciones, SHAP, escenarios y reflexión
@@ -137,7 +138,7 @@ data-science/
 └── src/                           # Funciones de limpieza (cleaning.py) e ingeniería de variables (features.py)
 ```
 
-**Material de cortes anteriores y de clase** (no necesario para ejecutar la entrega final):
+**Material de cortes anteriores y de clase.** No es necesario para ejecutar la entrega final y no va en el archivo comprimido de Teams; está en el repositorio del proyecto ([github.com/jairyara/data-science](https://github.com/jairyara/data-science)):
 - Segundo corte (comprensión y preparación de datos): [`notebooks/segundo_corte/`](notebooks/segundo_corte/), [`reports/segundo_corte/`](reports/segundo_corte/) y el [informe ejecutivo](reports/segundo_corte/INFORME_EJECUTIVO_SEGUNDO_CORTE.md).
 - Notebooks exploratorios iniciales: `notebooks/01_…04_*.ipynb`.
 - Talleres de clase: [`notebooks/bitacoras_clase/`](notebooks/bitacoras_clase/) y el proyecto de referencia Bike Sharing en [`notebooks/tercer_corte/proyecto_hecho_en_clase/`](notebooks/tercer_corte/proyecto_hecho_en_clase/).
